@@ -239,49 +239,12 @@
     <canvas id="science-bg-canvas" aria-hidden="true"></canvas>
 
     <!-- ===================================================================== -->
-    <!-- TOP WEBSITE SWITCHER BAR (Switch between the two separate websites)   -->
-    <!-- ===================================================================== -->
-    <div class="sticky top-0 z-50 bg-slate-950/95 backdrop-blur-md text-white border-b border-slate-800 px-3 sm:px-6 py-2.5 shadow-lg">
-        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
-            <!-- Site Switcher Pills -->
-            <div class="flex items-center gap-1.5 bg-slate-900 p-1 rounded-xl border border-slate-800">
-                <button
-                    id="tab-utp"
-                    onclick="switchSite('utp')"
-                    class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 bg-sky-500 text-slate-950 shadow-sm">
-                    1. UTP Framework
-                </button>
-                <button
-                    id="tab-publisher"
-                    onclick="switchSite('publisher')"
-                    class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-all duration-200 text-slate-300 hover:text-white hover:bg-slate-800">
-                    2. Publisher Books Portal
-                </button>
-            </div>
-
-            <!-- Right Utility Actions -->
-            <div class="flex items-center gap-2">
-                <button
-                    onclick="jumpToSection('utp-donate')"
-                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-200 border border-emerald-400/40 transition">
-                    <span>♥ Donate</span>
-                </button>
-                <button
-                    onclick="jumpToSection('utp-chat')"
-                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-500/20 hover:bg-sky-500/30 text-sky-200 border border-sky-400/40 transition">
-                    <span>FAQ</span>
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================================================================== -->
     <!-- WEBSITE 1: UTP FRAMEWORK & INTERACTIVE DASHBOARD                      -->
     <!-- ===================================================================== -->
     <div id="site-utp" class="site-fade relative z-10 min-h-screen bg-transparent text-slate-100">
 
         <!-- UTP Header -->
-        <header class="bg-utpBg/80 backdrop-blur-md border-b border-slate-800/80 sticky top-[53px] z-40">
+        <header class="bg-utpBg/80 backdrop-blur-md border-b border-slate-800/80 sticky top-0 z-40">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex justify-between items-center h-16">
                     <!-- Brand -->
@@ -807,7 +770,7 @@
         <footer class="bg-slate-950/75 border-t border-white/15 py-8 text-slate-300 text-xs sm:text-sm">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3">
                 <p>&copy; <span id="year-utp"></span> UTP Framework &bull; Created by <span data-bind="authorName" class="text-white font-semibold">Brionna Kintner</span></p>
-                <p>Contact: <a href="mailto:Brikintner7@gmail.com" data-bind="contactEmail" data-bind-email-link class="text-sky-400 hover:underline">Brikintner7@gmail.com</a></p>
+                <p>Contact: <a href="mailto:Brikintner7@gmail.com" data-bind="contactEmail" data-bind-email-link class="text-sky-400 hover:underline">Brikintner7@gmail.com</a> <span class="block text-slate-500">Response times vary; no fixed turnaround is promised.</span></p>
             </div>
         </footer>
     </div>
@@ -820,36 +783,26 @@
     <div id="site-publisher" class="hidden site-fade relative z-10 min-h-screen bg-paper/92 backdrop-blur-[2px] text-ink">
 
         <!-- Publisher Portal Navigation -->
-        <header class="bg-paper/95 backdrop-blur-md border-b border-stone-200 sticky top-[53px] z-40">
+        <header class="bg-paper/95 backdrop-blur-md border-b border-stone-200 sticky top-0 z-40">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex justify-between items-center h-16">
+                <div class="flex flex-wrap justify-between items-center min-h-16">
                     <a href="#pub-catalog" class="flex items-center gap-2.5">
                         <span class="font-serif text-lg sm:text-xl font-bold text-ink tracking-tight" data-bind="authorName">Brionna Kintner</span>
                         <span class="hidden sm:inline-block text-[11px] px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 font-semibold border border-amber-200">Author &amp; Publisher Kit</span>
                     </a>
 
-                    <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-stone-600">
-                        <a href="#pub-catalog" class="hover:text-ink transition">The Books</a>
-                        <a href="#pub-spotlight" class="hover:text-ink transition">Dossier &amp; Excerpts</a>
-                        <a href="#pub-companion" class="hover:text-ink transition">Companion Vision</a>
-                        <a href="#pub-author" class="hover:text-ink transition">Author</a>
-                        <a href="#pub-request" class="px-4 py-2 rounded-xl bg-ink text-white hover:bg-stone-800 transition shadow-sm">
-                            Request Manuscripts
-                        </a>
-                    </nav>
-
                     <button onclick="toggleMobileMenu('pub-mobile-menu')" class="md:hidden p-2 rounded-lg text-stone-700 hover:bg-stone-200/60" aria-label="Toggle Menu">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
                     </button>
-                </div>
 
-                <!-- Mobile Menu -->
-                <div id="pub-mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-stone-200 space-y-2">
-                    <a href="#pub-catalog" onclick="toggleMobileMenu('pub-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-700 hover:bg-stone-200/50">The Books</a>
-                    <a href="#pub-spotlight" onclick="toggleMobileMenu('pub-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-700 hover:bg-stone-200/50">Dossier &amp; Excerpts</a>
-                    <a href="#pub-companion" onclick="toggleMobileMenu('pub-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-700 hover:bg-stone-200/50">Companion Vision</a>
-                    <a href="#pub-author" onclick="toggleMobileMenu('pub-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-stone-700 hover:bg-stone-200/50">Author</a>
-                    <a href="#pub-request" onclick="toggleMobileMenu('pub-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-semibold bg-ink text-white text-center">Request Manuscripts</a>
+                    <nav id="pub-mobile-menu" class="hidden flex flex-col gap-2 w-full pb-4 pt-2 border-t border-stone-200 text-sm font-medium text-stone-600 md:flex md:w-auto md:flex-row md:items-center md:gap-6 md:border-0 md:pb-0 md:pt-0">
+                        <button onclick="switchSite('utp')" class="text-left text-sky-800 hover:text-sky-600 transition">UTP Framework</button>
+                        <a href="#pub-catalog" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">The Books</a>
+                        <a href="#pub-spotlight" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">Dossier &amp; Excerpts</a>
+                        <a href="#pub-companion" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">Companion Vision</a>
+                        <a href="#pub-author" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">Author</a>
+                        <a href="#pub-request" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="px-4 py-2 rounded-xl bg-ink text-white hover:bg-stone-800 transition shadow-sm">Request Manuscripts</a>
+                    </nav>
                 </div>
             </div>
         </header>
@@ -1000,7 +953,49 @@
 
                 <!-- Dynamic Dossier Content Container -->
                 <div id="dossier-content" class="space-y-10">
-                    <!-- Populated & updated dynamically by JavaScript -->
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="p-4 rounded-2xl bg-paper border border-stone-200">
+                            <p class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Category</p>
+                            <p class="text-sm font-bold text-ink mt-1">Philosophy &amp; Ideas</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-paper border border-stone-200">
+                            <p class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Word Count</p>
+                            <p class="text-sm font-bold text-ink mt-1">78,000 Words</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-paper border border-stone-200">
+                            <p class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Status</p>
+                            <p class="text-sm font-bold text-emerald-700 mt-1">Complete Manuscript</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-paper border border-stone-200">
+                            <p class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Rights Available</p>
+                            <p class="text-sm font-bold text-ink mt-1">World All Languages</p>
+                        </div>
+                    </div>
+                    <div class="grid lg:grid-cols-12 gap-8">
+                        <div class="lg:col-span-7 space-y-4">
+                            <h3 class="font-serif text-xl font-bold text-ink">Editorial Synopsis</h3>
+                            <p class="text-stone-600 leading-relaxed text-sm sm:text-base">We have never been more connected, yet shared understanding has rarely felt more fragile. Across institutions, technologies, and everyday conversation, signals travel faster than meaning can keep up.</p>
+                            <p class="text-stone-600 leading-relaxed text-sm sm:text-base">Drawing on systems theory, linguistics, and cognitive philosophy, <em>The Bridge of Meaning</em> traces how meaning is built—not as a passive broadcast, but as a living structural bridge between distinct minds and contexts.</p>
+                            <p class="text-stone-600 leading-relaxed text-sm sm:text-base">Accessible, vivid, and deeply practical, the book equips readers, leaders, and creators with concrete models for translating complexity into lasting clarity without flattening human nuance.</p>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <h3 class="font-serif text-xl font-bold text-ink mb-4">Comparable Titles</h3>
+                            <div class="space-y-3">
+                                <div class="p-4 rounded-xl bg-paper border border-stone-200">
+                                    <p class="font-semibold text-ink text-sm"><em>The Master and His Emissary</em> <span class="font-normal text-stone-500">by Iain McGilchrist</span></p>
+                                    <p class="text-xs text-stone-600 mt-1">Deep philosophical inquiry with enduring crossover appeal.</p>
+                                </div>
+                                <div class="p-4 rounded-xl bg-paper border border-stone-200">
+                                    <p class="font-semibold text-ink text-sm"><em>Thinking in Systems</em> <span class="font-normal text-stone-500">by Donella H. Meadows</span></p>
+                                    <p class="text-xs text-stone-600 mt-1">Clear conceptual frameworks that empower practical action.</p>
+                                </div>
+                                <div class="p-4 rounded-xl bg-paper border border-stone-200">
+                                    <p class="font-semibold text-ink text-sm"><em>The Art of Gathering</em> <span class="font-normal text-stone-500">by Priya Parker</span></p>
+                                    <p class="text-xs text-stone-600 mt-1">Human-centered insight into how shared meaning is cultivated.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Interactive Sample Chapter Reader -->
@@ -1024,7 +1019,9 @@
                             Chapter One &bull; The Space Between Signals
                         </p>
                         <div id="sample-reader-text" class="font-serif text-lg leading-relaxed text-stone-800 space-y-5">
-                            <!-- Populated dynamically per selected book -->
+                            <p>Every misunderstanding begins long before a word is spoken. It begins in the quiet assumption that two people standing on opposite banks of an experience are looking at the same river.</p>
+                            <p>For decades, we treated communication as a delivery problem: build faster channels, increase bandwidth, and clarity will inevitably follow. Instead, we discovered the opposite. Speed without shared structure does not create understanding; it amplifies drift.</p>
+                            <p>A bridge is never merely a line between two points. It is a negotiated architecture—one that respects the weight of what must cross it and the terrain on either side. Meaning works the exact same way.</p>
                         </div>
                         <div class="mt-8 pt-6 border-t border-stone-200 flex flex-col sm:flex-row items-center justify-between gap-4">
                             <span class="text-xs text-stone-500 italic">Preview excerpt by <span data-bind="authorName">Brionna Kintner</span>. Full manuscript &amp; chapter outline available upon request.</span>
@@ -1054,7 +1051,7 @@
                         </div>
                         <div class="p-5 rounded-2xl bg-paper border border-stone-200">
                             <h3 class="font-bold text-ink text-sm mb-1.5">Built-in Ecosystem</h3>
-                            <p class="text-xs text-stone-600 leading-relaxed">Accompanied by the public UTP Framework website and its interactive browser demo.</p>
+                            <p class="text-xs text-stone-600 leading-relaxed">Explore the framework demo and read excerpts from both books.</p>
                         </div>
                         <div class="p-5 rounded-2xl bg-paper border border-stone-200">
                             <h3 class="font-bold text-ink text-sm mb-1.5">Long-Tail Backlist</h3>
@@ -1076,7 +1073,7 @@
                         <p class="text-amberGold font-semibold text-xs uppercase tracking-widest mb-1">About the Author &amp; Creator</p>
                         <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-3" data-bind="authorName">Brionna Kintner</h2>
                         <p class="text-stone-600 leading-relaxed text-sm sm:text-base mb-4">
-                            <span data-bind="authorName">Brionna Kintner</span> is the author of <em>The Bridge of Meaning</em> and <em>The Agency of Architecture</em>, as well as the creator of the <strong>UTP Framework</strong> and this digital platform. Her work bridges systems design, spatial philosophy, and practical human agency for readers, organizations, and thinkers worldwide.
+                            <span data-bind="authorName">Brionna Kintner</span> is the author of <em>The Bridge of Meaning</em> and <em>The Agency of Architecture</em> and the creator of the <strong>UTP Framework</strong>. Her writing explores systems design, spatial philosophy, and human agency.
                         </p>
                         <div class="flex flex-wrap gap-2.5 text-xs font-medium">
                             <span class="px-3 py-1 rounded-full bg-white border border-stone-200 text-stone-600">Available for Keynotes &amp; Podcasts</span>
@@ -1159,7 +1156,7 @@
         <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800 text-xs sm:text-sm">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-3">
                 <p>&copy; <span id="year-pub"></span> <span data-bind="authorName" class="text-white font-semibold">Brionna Kintner</span>. All Rights Reserved.</p>
-                <p>Rights &amp; Editorial Contact: <a href="mailto:Brikintner7@gmail.com" data-bind="contactEmail" data-bind-email-link class="text-amber-200 hover:underline">Brikintner7@gmail.com</a></p>
+                <p>Rights &amp; Editorial Contact: <a href="mailto:Brikintner7@gmail.com" data-bind="contactEmail" data-bind-email-link class="text-amber-200 hover:underline">Brikintner7@gmail.com</a> <span class="block text-slate-500">Response times vary; no fixed turnaround is promised.</span></p>
             </div>
         </footer>
     </div>
@@ -1539,19 +1536,13 @@
         function switchSite(target) {
             const siteUtp = document.getElementById('site-utp');
             const sitePub = document.getElementById('site-publisher');
-            const tabUtp = document.getElementById('tab-utp');
-            const tabPub = document.getElementById('tab-publisher');
 
             if (target === 'utp') {
                 siteUtp.classList.remove('hidden');
                 sitePub.classList.add('hidden');
-                tabUtp.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 bg-sky-500 text-slate-950 shadow-sm';
-                tabPub.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-all duration-200 text-slate-300 hover:text-white hover:bg-slate-800';
             } else {
                 siteUtp.classList.add('hidden');
                 sitePub.classList.remove('hidden');
-                tabPub.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all duration-200 bg-amberGold text-slate-950 shadow-sm';
-                tabUtp.className = 'px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium transition-all duration-200 text-slate-300 hover:text-white hover:bg-slate-800';
             }
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
