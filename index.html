@@ -269,13 +269,7 @@
                 <button
                     onclick="jumpToSection('utp-chat')"
                     class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-sky-500/20 hover:bg-sky-500/30 text-sky-200 border border-sky-400/40 transition">
-                    <span>Chat</span>
-                </button>
-                <button
-                    onclick="toggleCustomizeModal(true)"
-                    class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 transition">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
-                    <span>Customize</span>
+                    <span>FAQ</span>
                 </button>
             </div>
         </div>
@@ -306,7 +300,7 @@
                         <a href="#utp-dashboard" class="text-sky-300 hover:text-white transition">Dashboard</a>
                         <a href="#utp-layers" class="hover:text-white transition">Architecture</a>
                         <a href="#utp-donate" class="text-emerald-300 hover:text-white transition">Donate</a>
-                        <a href="#utp-chat" class="hover:text-white transition">Chat</a>
+                        <a href="#utp-chat" class="hover:text-white transition">FAQ</a>
                         <button onclick="switchSite('publisher')" class="text-amber-300 hover:text-amber-200 transition">
                             Books &rarr;
                         </button>
@@ -326,7 +320,7 @@
                     <a href="#utp-dashboard" onclick="toggleMobileMenu('utp-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-sky-300 hover:bg-slate-800">Interactive Dashboard</a>
                     <a href="#utp-layers" onclick="toggleMobileMenu('utp-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-slate-800">Architecture</a>
                     <a href="#utp-donate" onclick="toggleMobileMenu('utp-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-emerald-300 hover:bg-slate-800">Support &amp; Donate</a>
-                    <a href="#utp-chat" onclick="toggleMobileMenu('utp-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-slate-800">Live Chat Area</a>
+                    <a href="#utp-chat" onclick="toggleMobileMenu('utp-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-200 hover:bg-slate-800">FAQ Assistant</a>
                     <button onclick="switchSite('publisher')" class="w-full text-left block px-3 py-2 rounded-lg text-sm font-semibold text-amber-300 hover:bg-slate-800">View Publisher Books Portal &rarr;</button>
                     <a href="#utp-contact" onclick="toggleMobileMenu('utp-mobile-menu')" class="block px-3 py-2 rounded-lg text-sm font-semibold bg-sky-400 text-slate-950 text-center">Deploy / Inquire</a>
                 </div>
@@ -339,7 +333,7 @@
                 <div class="max-w-3xl">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-300 text-xs font-mono mb-6">
                         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                        UTP CORE ENGINE &bull; LIVE INTERACTIVE ENVIRONMENT
+                        UTP FRAMEWORK • INTERACTIVE CONCEPT DEMO
                     </div>
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.08] mb-6">
                         The <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-400">UTP Framework</span> for Coherent Systems &amp; Agency.
@@ -368,9 +362,9 @@
                 <!-- Dashboard Header + Scenario Presets -->
                 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
                     <div>
-                        <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-1.5">Live Simulation Console</p>
+                        <p class="font-mono text-xs uppercase tracking-widest text-sky-400 mb-1.5">Interactive Parameter Sandbox</p>
                         <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">UTP Interactive Dashboard</h2>
-                        <p class="text-slate-400 text-sm mt-1">Adjust parameters, toggle framework layers, and inspect live system telemetry in real time.</p>
+                        <p class="text-slate-400 text-sm mt-1">Explore how the framework responds to different inputs. This conceptual demo calculates illustrative values in your browser; it is not connected to a live system and does not measure operational performance.</p>
                     </div>
 
                     <!-- Scenario Preset Buttons -->
@@ -383,12 +377,12 @@
                     </div>
                 </div>
 
-                <!-- Top Live KPI Strip -->
+                <!-- Illustrative, locally calculated scenario outputs -->
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
                     <div class="bg-utpCard border border-slate-800 rounded-2xl p-5">
                         <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-mono text-slate-400 uppercase">Coherence Index</span>
-                            <span id="kpi-status-badge" class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">OPTIMAL</span>
+                            <span class="text-xs font-mono text-slate-400 uppercase">Illustrative Coherence</span>
+                            <span id="kpi-status-badge" class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30">MODEL OUTPUT</span>
                         </div>
                         <p class="text-3xl font-bold font-mono text-white"><span id="kpi-coherence">84</span><span class="text-lg text-sky-400">%</span></p>
                         <div class="w-full h-1.5 bg-slate-800 rounded-full mt-3 overflow-hidden">
@@ -398,8 +392,8 @@
 
                     <div class="bg-utpCard border border-slate-800 rounded-2xl p-5">
                         <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-mono text-slate-400 uppercase">Agency Score</span>
-                            <span class="text-[10px] font-mono text-sky-400">ACTIVE</span>
+                            <span class="text-xs font-mono text-slate-400 uppercase">Illustrative Agency</span>
+                            <span class="text-[10px] font-mono text-sky-400">MODEL OUTPUT</span>
                         </div>
                         <p class="text-3xl font-bold font-mono text-white"><span id="kpi-agency">78</span><span class="text-lg text-indigo-400">/100</span></p>
                         <div class="w-full h-1.5 bg-slate-800 rounded-full mt-3 overflow-hidden">
@@ -409,24 +403,24 @@
 
                     <div class="bg-utpCard border border-slate-800 rounded-2xl p-5">
                         <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-mono text-slate-400 uppercase">Active Layers</span>
-                            <span class="text-[10px] font-mono text-slate-400">MODULES</span>
+                            <span class="text-xs font-mono text-slate-400 uppercase">Enabled Demo Layers</span>
+                            <span class="text-[10px] font-mono text-slate-400">LOCAL INPUT</span>
                         </div>
                         <p class="text-3xl font-bold font-mono text-white"><span id="kpi-layers">4</span><span class="text-lg text-slate-500">/4</span></p>
-                        <p class="text-xs text-slate-400 mt-2.5 font-mono" id="kpi-throughput">Throughput: 96.4 ops/s</p>
+                        <p class="text-xs text-slate-400 mt-2.5 font-mono" id="kpi-throughput">Illustrative throughput index: 96.4</p>
                     </div>
 
                     <div class="bg-utpCard border border-slate-800 rounded-2xl p-5">
                         <div class="flex items-center justify-between mb-2">
-                            <span class="text-xs font-mono text-slate-400 uppercase">System Friction</span>
-                            <span class="text-[10px] font-mono text-amber-300">DELTA</span>
+                            <span class="text-xs font-mono text-slate-400 uppercase">Illustrative Friction Index</span>
+                            <span class="text-[10px] font-mono text-amber-300">MODEL OUTPUT</span>
                         </div>
-                        <p class="text-3xl font-bold font-mono text-white"><span id="kpi-friction">14.2</span><span class="text-lg text-amber-400">ms</span></p>
-                        <p class="text-xs text-slate-400 mt-2.5 font-mono" id="kpi-stability">Stability: High</p>
+                        <p class="text-3xl font-bold font-mono text-white"><span id="kpi-friction">14.2</span></p>
+                        <p class="text-xs text-slate-400 mt-2.5 font-mono" id="kpi-stability">Illustrative model output</p>
                     </div>
                 </div>
 
-                <!-- Main Dashboard Grid: Controls + Live Visuals + Telemetry Log -->
+                <!-- Main Dashboard Grid: Controls, illustrative visualization, and local event log -->
                 <div class="grid lg:grid-cols-12 gap-6">
 
                     <!-- Left Column: Parameter Sliders & Module Toggles -->
@@ -511,7 +505,7 @@
                                 <label class="flex items-center justify-between p-3 rounded-xl bg-slate-900/90 border border-slate-800 cursor-pointer hover:border-slate-700 transition">
                                     <div>
                                         <p class="text-sm font-semibold text-white">L4: Telemetry &amp; Audit Bus</p>
-                                        <p class="text-xs text-slate-400">Real-time coherence monitoring &amp; logging</p>
+                                        <p class="text-xs text-slate-400">Example approach to coherence monitoring and audit logging</p>
                                     </div>
                                     <input type="checkbox" id="mod-l4" checked onchange="updateDashboard('Layer L4 toggled')" class="w-4 h-4 accent-sky-400 rounded">
                                 </label>
@@ -519,17 +513,17 @@
                         </div>
                     </div>
 
-                    <!-- Right Column: Live Dynamic Chart + Node Inspector + Event Stream -->
+                    <!-- Right Column: Scenario chart and local event log -->
                     <div class="lg:col-span-7 space-y-6">
 
                         <!-- Dynamic SVG Telemetry Chart -->
                         <div class="bg-utpCard border border-slate-800 rounded-2xl p-6">
                             <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
                                 <div>
-                                    <h3 class="text-sm font-mono font-semibold text-white uppercase tracking-wider">Real-Time System Equilibrium</h3>
-                                    <p class="text-xs text-slate-400 mt-0.5">Live balance across UTP framework dimensions</p>
+                                    <h3 class="text-sm font-mono font-semibold text-white uppercase tracking-wider">Scenario Balance</h3>
+                                    <p class="text-xs text-slate-400 mt-0.5">Illustrative balance across UTP framework dimensions</p>
                                 </div>
-                                <span class="font-mono text-xs text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-lg">LIVE SYNC</span>
+                                <span class="font-mono text-xs text-sky-300 bg-sky-500/10 border border-sky-500/20 px-2.5 py-1 rounded-lg">LOCAL DEMO</span>
                             </div>
 
                             <!-- Interactive Bar & Curve Visualization -->
@@ -570,7 +564,7 @@
                                 </div>
                             </div>
 
-                            <!-- Live Diagnostic Insight -->
+                            <!-- Scenario diagnostic -->
                             <div class="mt-4 p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 flex items-start gap-3">
                                 <span class="text-sky-400 font-mono text-xs font-bold mt-0.5">[DIAGNOSTIC]</span>
                                 <p id="dashboard-diagnostic" class="text-xs sm:text-sm text-slate-300 leading-relaxed">
@@ -579,15 +573,15 @@
                             </div>
                         </div>
 
-                        <!-- Live Telemetry Console Log -->
+                        <!-- Local demo event log -->
                         <div class="bg-utpCard border border-slate-800 rounded-2xl p-6">
                             <div class="flex items-center justify-between mb-3">
-                                <h3 class="text-sm font-mono font-semibold text-white uppercase tracking-wider">Framework Event Stream</h3>
+                                <h3 class="text-sm font-mono font-semibold text-white uppercase tracking-wider">Local Demo Event Log</h3>
                                 <button onclick="clearEventLog()" class="text-xs font-mono text-slate-400 hover:text-white transition">Clear Log</button>
                             </div>
                             <div id="utp-event-log" class="bg-slate-950 border border-slate-800 rounded-xl p-4 font-mono text-xs space-y-2 h-44 overflow-y-auto text-slate-300">
-                                <div><span class="text-slate-500">[INIT]</span> <span class="text-emerald-400">UTP Core v2.4 mounted successfully.</span></div>
-                                <div><span class="text-slate-500">[SYNC]</span> 4/4 framework modules online. Ready for parameter input.</div>
+                                <div><span class="text-slate-500">[INIT]</span> <span class="text-emerald-400">Concept demo initialized; values are calculated in this browser.</span></div>
+                                <div><span class="text-slate-500">[LOCAL]</span> Four illustrative layers ready for parameter input.</div>
                             </div>
                         </div>
 
@@ -623,8 +617,8 @@
                     </div>
                     <div class="p-6 rounded-2xl bg-utpCard border border-slate-800 hover:border-amber-500/40 transition">
                         <span class="font-mono text-xs text-amber-400 font-bold">LAYER 04</span>
-                        <h3 class="text-lg font-bold text-white mt-2 mb-2">Live Telemetry</h3>
-                        <p class="text-sm text-slate-400 leading-relaxed">Continuous visibility into coherence, friction, and emergent behavior across live deployments.</p>
+                        <h3 class="text-lg font-bold text-white mt-2 mb-2">Telemetry &amp; Audit</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">A proposed approach for tracking coherence, friction, and emergent behavior when implemented in a deployed system.</p>
                     </div>
                 </div>
             </div>
@@ -655,7 +649,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 parallax-shift" data-parallax-strength="9">
                 <div class="grid lg:grid-cols-12 gap-8 items-stretch">
 
-                    <!-- Left Info & Progress Card -->
+                    <!-- Optional external tip -->
                     <div class="lg:col-span-5 bg-slate-900/60 backdrop-blur-md border border-white/20 rounded-2xl p-7 sm:p-8 flex flex-col justify-between shadow-xl">
                         <div>
                             <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-400/20 text-emerald-200 border border-emerald-300/40 text-xs font-mono mb-4">
@@ -663,41 +657,21 @@
                             </span>
                             <h2 class="text-3xl font-bold text-white tracking-tight mb-3">Support the UTP Framework &amp; Books</h2>
                             <p class="text-slate-100/90 text-sm sm:text-base leading-relaxed mb-6">
-                                Every contribution directly supports <strong class="text-white" data-bind="authorName">Brionna Kintner</strong> in expanding the open UTP Framework dashboard, hosting workshops, and bringing <em>The Bridge of Meaning</em> and <em>The Agency of Architecture</em> to readers everywhere.
+                                If you choose, you can send a voluntary tip to <strong class="text-white" data-bind="authorName">Brionna Kintner</strong> using Cash App. Payment is handled by Cash App, not this website.
                             </p>
                         </div>
 
-                        <!-- Live Community Funding Progress -->
-                        <div class="p-5 rounded-xl bg-slate-950/55 border border-white/15">
-                            <div class="flex items-baseline justify-between mb-2">
-                                <span class="text-2xl font-bold font-mono text-emerald-300">$<span id="donate-total-raised">3,450</span></span>
-                                <span class="text-xs font-mono text-slate-300">of $5,000 goal</span>
-                            </div>
-                            <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden mb-2.5">
-                                <div id="donate-progress-bar" class="h-full bg-gradient-to-r from-emerald-400 via-teal-300 to-amber-300 rounded-full transition-all duration-500" style="width: 69%"></div>
-                            </div>
-                            <p class="text-xs text-slate-300 font-mono">
-                                <span id="donate-supporter-count" class="text-white font-semibold">48</span> supporters have contributed
-                            </p>
-                        </div>
+                        <p class="text-xs text-slate-300">This site does not collect payment details, record contributions, or track fundraising totals.</p>
                     </div>
 
                     <!-- Right Interactive Donation Form -->
                     <div class="lg:col-span-7 bg-slate-900/65 backdrop-blur-md border border-white/20 rounded-2xl p-7 sm:p-8 shadow-xl">
-                        <!-- Frequency Toggle -->
                         <div class="flex items-center justify-between flex-wrap gap-3 mb-6">
-                            <h3 class="text-lg font-bold text-white">Choose a Contribution</h3>
-                            <div class="inline-flex bg-slate-950/70 p-1 rounded-xl border border-white/15">
-                                <button id="freq-once" type="button" onclick="setDonationFrequency('once')" class="px-4 py-1.5 rounded-lg text-xs font-semibold bg-emerald-400 text-slate-950 transition">
-                                    One-Time
-                                </button>
-                                <button id="freq-monthly" type="button" onclick="setDonationFrequency('monthly')" class="px-4 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition">
-                                    Monthly
-                                </button>
-                            </div>
+                            <h3 class="text-lg font-bold text-white">Optional Cash App Tip</h3>
                         </div>
 
                         <form onsubmit="handleDonationSubmit(event)" class="space-y-5">
+                            <p class="text-sm text-slate-300">Choose an amount to open Cash App in a new tab. Review and confirm the payment there; this page cannot verify that a payment was made.</p>
                             <!-- Preset Amounts -->
                             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
                                 <button type="button" data-amount="10" onclick="selectDonationAmount(10)" class="donate-amt-btn py-3 rounded-xl border border-white/20 bg-slate-950/50 text-white font-mono font-bold text-base hover:border-emerald-300 transition">$10</button>
@@ -706,21 +680,10 @@
                                 <button type="button" data-amount="100" onclick="selectDonationAmount(100)" class="donate-amt-btn py-3 rounded-xl border border-white/20 bg-slate-950/50 text-white font-mono font-bold text-base hover:border-emerald-300 transition">$100</button>
                             </div>
 
-                            <!-- Custom Amount & Supporter Name -->
-                            <div class="grid sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label for="donate-custom-amount" class="block text-xs font-mono text-slate-200 uppercase mb-1.5">Amount (USD)</label>
-                                    <input id="donate-custom-amount" type="number" min="1" step="1" value="25" required oninput="updateDonateButtonLabel()" class="w-full px-4 py-2.5 rounded-xl border border-white/20 bg-slate-950/70 text-white font-mono text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400">
-                                </div>
-                                <div>
-                                    <label for="donate-name" class="block text-xs font-mono text-slate-200 uppercase mb-1.5">Your Name (Optional)</label>
-                                    <input id="donate-name" type="text" placeholder="Supporter Name" class="w-full px-4 py-2.5 rounded-xl border border-white/20 bg-slate-950/70 text-white text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400">
-                                </div>
-                            </div>
-
+                            <!-- Custom amount -->
                             <div>
-                                <label for="donate-note" class="block text-xs font-mono text-slate-200 uppercase mb-1.5">Message of Support (Optional)</label>
-                                <input id="donate-note" type="text" placeholder="Excited for the UTP Framework and both books!" class="w-full px-4 py-2.5 rounded-xl border border-white/20 bg-slate-950/70 text-white text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400">
+                                <label for="donate-custom-amount" class="block text-xs font-mono text-slate-200 uppercase mb-1.5">Amount (USD)</label>
+                                <input id="donate-custom-amount" type="number" min="1" step="1" value="25" required oninput="updateDonateButtonLabel()" class="w-full px-4 py-2.5 rounded-xl border border-white/20 bg-slate-950/70 text-white font-mono text-sm focus:outline-none focus:ring-2 focus:ring-emerald-400">
                             </div>
 
                             <!-- Cash App Direct Info Bar -->
@@ -728,7 +691,7 @@
                                 <div class="flex items-center gap-2.5">
                                     <span class="w-7 h-7 rounded-lg bg-[#00D632] text-slate-950 font-extrabold text-sm flex items-center justify-center shadow-sm">$</span>
                                     <div>
-                                        <p class="text-[11px] font-mono uppercase tracking-wider text-emerald-200">Cash App Banking</p>
+                                        <p class="text-[11px] font-mono uppercase tracking-wider text-emerald-200">Cash App (external payment)</p>
                                         <p class="text-sm font-mono font-bold text-white" data-bind="cashtag">$BrionnaKintner</p>
                                     </div>
                                 </div>
@@ -738,7 +701,7 @@
                             </div>
 
                             <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#00D632] via-emerald-400 to-amber-300 text-slate-950 font-bold text-sm hover:brightness-110 transition shadow-lg">
-                                Donate <span id="donate-btn-label">$25 One-Time</span> via Cash App
+                                Continue to Cash App: <span id="donate-btn-label">$25</span>
                             </button>
                         </form>
                     </div>
@@ -748,17 +711,17 @@
         </section>
 
         <!-- =============================================================== -->
-        <!-- LIVE COMMUNITY & STUDIO CHAT AREA                               -->
+        <!-- LOCAL FAQ ASSISTANT                                              -->
         <!-- =============================================================== -->
         <section id="utp-chat" class="py-16 sm:py-20 bg-transparent border-b border-white/15">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 parallax-shift" data-parallax-strength="9">
                 <div class="text-center mb-8">
                     <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-400/20 text-sky-200 border border-sky-300/40 text-xs font-mono mb-3">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                        INTERACTIVE CHAT LOUNGE
+                        <span class="w-2 h-2 rounded-full bg-sky-300"></span>
+                        LOCAL FAQ ASSISTANT
                     </span>
-                    <h2 class="text-3xl font-bold text-white drop-shadow-sm">UTP &amp; Books Live Chat Area</h2>
-                    <p class="text-slate-100/90 mt-2 text-sm">Ask questions about the UTP Framework, discuss <em>The Bridge of Meaning</em> or <em>The Agency of Architecture</em>, or leave a note for Brionna.</p>
+                    <h2 class="text-3xl font-bold text-white drop-shadow-sm">UTP &amp; Books FAQ Assistant</h2>
+                    <p class="text-slate-100/90 mt-2 text-sm">This browser-only FAQ responds to a few preset topics. It is not a live chat, does not contact Brionna, and does not send or store your messages.</p>
                 </div>
 
                 <div class="bg-slate-900/65 backdrop-blur-md border border-white/20 rounded-2xl shadow-2xl overflow-hidden">
@@ -767,12 +730,11 @@
                         <div class="flex items-center gap-2.5">
                             <div class="w-8 h-8 rounded-full bg-gradient-to-br from-emerald-400 to-sky-400 text-slate-950 font-bold text-xs flex items-center justify-center">BK</div>
                             <div>
-                                <p class="text-sm font-semibold text-white leading-tight">Brionna Kintner Studio Chat</p>
-                                <p class="text-[11px] text-emerald-300 font-mono">Online &bull; Instant UTP Guide Active</p>
+                                <p class="text-sm font-semibold text-white leading-tight">Automated FAQ</p>
+                                <p class="text-[11px] text-emerald-300 font-mono">Replies are generated locally from preset text</p>
                             </div>
                         </div>
                         <div class="flex items-center gap-2">
-                            <input id="chat-username" type="text" value="Guest" aria-label="Chat display name" class="w-28 sm:w-36 px-2.5 py-1 rounded-lg bg-slate-900 border border-white/20 text-xs text-white focus:outline-none focus:ring-1 focus:ring-sky-400" placeholder="Your name">
                             <button type="button" onclick="clearChatMessages()" class="text-xs font-mono text-slate-300 hover:text-white px-2.5 py-1 rounded-lg bg-slate-800/80 border border-white/10 transition">Clear</button>
                         </div>
                     </div>
@@ -791,9 +753,9 @@
                         <div class="flex items-start gap-3">
                             <div class="w-7 h-7 rounded-full bg-emerald-400/25 border border-emerald-300/40 text-emerald-200 font-mono text-xs flex items-center justify-center shrink-0">UTP</div>
                             <div class="bg-slate-950/70 border border-white/15 rounded-2xl rounded-tl-sm px-4 py-3 max-w-[82%]">
-                                <p class="text-[11px] font-mono text-emerald-300 mb-1">Studio Guide &bull; Just now</p>
+                                <p class="text-[11px] font-mono text-emerald-300 mb-1">FAQ Assistant &bull; Example</p>
                                 <p class="text-sm text-slate-100 leading-relaxed">
-                                    Welcome! Feel free to chat here about the <strong>UTP Framework</strong>, ask about <strong>The Bridge of Meaning</strong> or <strong>The Agency of Architecture</strong>, or drop a message for <strong>Brionna Kintner</strong>.
+                                    Welcome! Choose a topic or ask a question about the <strong>UTP Framework</strong>, <strong>The Bridge of Meaning</strong>, or <strong>The Agency of Architecture</strong>. Replies are preset and visible only in this browser session.
                                 </p>
                             </div>
                         </div>
@@ -801,7 +763,7 @@
 
                     <!-- Chat Input Form -->
                     <form onsubmit="sendChatMessage(event)" class="p-4 bg-slate-950/65 border-t border-white/15 flex items-center gap-3">
-                        <input id="chat-input" type="text" required placeholder="Type a message to join the conversation..." class="flex-1 px-4 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-400">
+                        <input id="chat-input" type="text" required placeholder="Ask a question (shown only in this browser)" class="flex-1 px-4 py-2.5 rounded-xl bg-slate-900/90 border border-white/20 text-white text-sm placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-400">
                         <button type="submit" class="px-5 py-2.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-bold text-sm transition shrink-0">
                             Send
                         </button>
@@ -816,7 +778,7 @@
                 <div class="text-center mb-10">
                     <p class="font-mono text-xs uppercase tracking-widest text-amber-200 mb-2">Connect</p>
                     <h2 class="text-3xl font-bold text-white drop-shadow-sm">UTP Framework Inquiries</h2>
-                    <p class="text-slate-100/90 mt-2 text-sm">Request technical specifications, workshops, or collaboration on UTP implementations.</p>
+                    <p class="text-slate-100/90 mt-2 text-sm">Request technical specifications, workshops, or collaboration on UTP implementations. Submitting opens an email draft in your email app; this site does not send or store your message.</p>
                 </div>
 
                 <form onsubmit="handleFormSubmit(event, 'UTP Framework Inquiry')" class="bg-slate-950/80 border border-white/15 rounded-2xl p-6 sm:p-8 space-y-5 shadow-xl">
@@ -1092,7 +1054,7 @@
                         </div>
                         <div class="p-5 rounded-2xl bg-paper border border-stone-200">
                             <h3 class="font-bold text-ink text-sm mb-1.5">Built-in Ecosystem</h3>
-                            <p class="text-xs text-stone-600 leading-relaxed">Supported by the live UTP Framework website, interactive dashboard, and speaking circuit.</p>
+                            <p class="text-xs text-stone-600 leading-relaxed">Accompanied by the public UTP Framework website and its interactive browser demo.</p>
                         </div>
                         <div class="p-5 rounded-2xl bg-paper border border-stone-200">
                             <h3 class="font-bold text-ink text-sm mb-1.5">Long-Tail Backlist</h3>
@@ -1134,7 +1096,7 @@
                     <p class="text-amber-300 font-semibold text-xs uppercase tracking-widest mb-2">Acquisitions &amp; Rights</p>
                     <h2 class="font-serif text-3xl sm:text-4xl font-bold">Request Full Manuscripts &amp; Proposals</h2>
                     <p class="text-slate-300 mt-2 text-sm sm:text-base">
-                        Select the title(s) you wish to review. Complete DOCX/PDF manuscripts and full publisher pitch decks are delivered promptly.
+                        Select the title(s) you wish to discuss. Submitting opens an email draft in your email app; review and send it there. This site does not send or store submissions. Manuscript availability and response timing are confirmed individually.
                     </p>
                 </div>
 
@@ -1203,52 +1165,6 @@
     </div>
 
     <!-- ===================================================================== -->
-    <!-- QUICK CUSTOMIZE MODAL                                                 -->
-    <!-- ===================================================================== -->
-    <div id="customize-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white text-slate-900 rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
-            <div class="flex justify-between items-center mb-5">
-                <div>
-                    <h3 class="text-lg font-bold text-slate-900">Customize Details</h3>
-                    <p class="text-xs text-slate-500">Update your author name, email, and word counts across both sites.</p>
-                </div>
-                <button onclick="toggleCustomizeModal(false)" class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-700">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-                </button>
-            </div>
-
-            <div class="space-y-4">
-                <div>
-                    <label class="block text-xs font-semibold text-slate-700 mb-1">Author / Creator / Publisher Name</label>
-                    <input id="input-authorName" type="text" value="Brionna Kintner" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sky-500 focus:outline-none">
-                </div>
-                <div>
-                    <label class="block text-xs font-semibold text-slate-700 mb-1">Contact Email (Both Sites)</label>
-                    <input id="input-contactEmail" type="email" value="Brikintner7@gmail.com" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sky-500 focus:outline-none">
-                </div>
-                <div>
-                    <label class="block text-xs font-semibold text-slate-700 mb-1">Cash App $Cashtag</label>
-                    <input id="input-cashtag" type="text" value="$BrionnaKintner" placeholder="$YourCashtag" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm font-mono focus:ring-2 focus:ring-emerald-500 focus:outline-none">
-                </div>
-                <div class="grid grid-cols-2 gap-3">
-                    <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Bridge of Meaning Words</label>
-                        <input id="input-bridgeWords" type="text" value="78,000 Words" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sky-500 focus:outline-none">
-                    </div>
-                    <div>
-                        <label class="block text-xs font-semibold text-slate-700 mb-1">Agency of Arch. Words</label>
-                        <input id="input-archWords" type="text" value="84,000 Words" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-sky-500 focus:outline-none">
-                    </div>
-                </div>
-            </div>
-
-            <div class="mt-6 flex justify-end gap-2">
-                <button onclick="toggleCustomizeModal(false)" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition">Cancel</button>
-                <button onclick="applyCustomizations()" class="px-5 py-2 rounded-xl text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800 transition">Save Changes</button>
-            </div>
-        </div>
-    </div>
-
     <!-- ===================================================================== -->
     <!-- TOAST NOTIFICATION (Replaces browser alert())                         -->
     <!-- ===================================================================== -->
@@ -1676,26 +1592,16 @@
                 document.getElementById('bar-agency').style.width = `${agencyScore}%`;
 
                 document.getElementById('kpi-layers').textContent = activeCount;
-                document.getElementById('kpi-throughput').textContent = `Throughput: ${throughput} ops/s`;
+                document.getElementById('kpi-throughput').textContent = `Illustrative throughput index: ${throughput}`;
 
                 document.getElementById('kpi-friction').textContent = friction;
-                document.getElementById('kpi-stability').textContent =
-                    coherence >= 75 ? 'Stability: High' : coherence >= 50 ? 'Stability: Moderate' : 'Stability: Strained';
+                document.getElementById('kpi-stability').textContent = 'Illustrative model output';
 
-                // Status badge
+                // Keep the output explicitly labeled as simulated regardless of the modeled score.
                 const badge = document.getElementById('kpi-status-badge');
-                if (coherence >= 75) {
-                    badge.textContent = 'OPTIMAL';
-                    badge.className = 'text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30';
-                } else if (coherence >= 50) {
-                    badge.textContent = 'ADAPTIVE';
-                    badge.className = 'text-[10px] font-mono px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30';
-                } else {
-                    badge.textContent = 'DRIFTING';
-                    badge.className = 'text-[10px] font-mono px-2 py-0.5 rounded-full bg-rose-500/15 text-rose-300 border border-rose-500/30';
-                }
+                badge.textContent = 'MODEL OUTPUT';
 
-                // Update live bar chart
+                // Update the illustrative scenario chart.
                 const vals = [arch, meaning, agency, feedback];
                 vals.forEach((v, idx) => {
                     document.getElementById(`chart-lbl-${idx + 1}`).textContent = `${v}%`;
@@ -1715,7 +1621,7 @@
                 }
 
                 if (changedLabel) {
-                    appendEventLog(`Updated ${changedLabel} → Coherence ${coherence}% | Friction ${friction}ms`);
+                    appendEventLog(`Updated ${changedLabel} → Illustrative coherence ${coherence}% | Friction index ${friction}`);
                 }
             } catch (err) {
                 console.error('Dashboard update error:', err);
@@ -1765,7 +1671,7 @@
         function clearEventLog() {
             const log = document.getElementById('utp-event-log');
             if (!log) return;
-            log.innerHTML = '<div><span class="text-slate-500">[CLEAR]</span> Telemetry buffer reset.</div>';
+            log.innerHTML = '<div><span class="text-slate-500">[CLEAR]</span> Local demo event log cleared.</div>';
         }
 
         /**
@@ -1787,9 +1693,6 @@
                 tabBridge.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-medium text-stone-600 hover:text-ink transition';
             }
 
-            const wordsEl = document.getElementById(bookKey === 'bridge' ? 'input-bridgeWords' : 'input-archWords');
-            const wordCount = wordsEl ? wordsEl.value : book.defaultWords;
-
             const container = document.getElementById('dossier-content');
             container.innerHTML = `
                 <div class="grid md:grid-cols-4 gap-4">
@@ -1799,7 +1702,7 @@
                     </div>
                     <div class="p-4 rounded-2xl bg-paper border border-stone-200">
                         <p class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Word Count</p>
-                        <p class="text-sm font-bold text-ink mt-1">${wordCount}</p>
+                        <p class="text-sm font-bold text-ink mt-1">${book.defaultWords}</p>
                     </div>
                     <div class="p-4 rounded-2xl bg-paper border border-stone-200">
                         <p class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Status</p>
@@ -1868,49 +1771,11 @@
             if (el) el.classList.toggle('hidden');
         }
 
-        function toggleCustomizeModal(show) {
-            const modal = document.getElementById('customize-modal');
-            if (modal) modal.classList.toggle('hidden', !show);
-        }
-
-        function applyCustomizations() {
-            const authorName = document.getElementById('input-authorName').value.trim() || 'Brionna Kintner';
-            const contactEmail = document.getElementById('input-contactEmail').value.trim() || 'Brikintner7@gmail.com';
-            const rawCashtag = document.getElementById('input-cashtag').value.trim() || '$BrionnaKintner';
-            const cashtag = rawCashtag.startsWith('$') ? rawCashtag : `$${rawCashtag}`;
-            const bridgeWords = document.getElementById('input-bridgeWords').value.trim() || '78,000 Words';
-            const archWords = document.getElementById('input-archWords').value.trim() || '84,000 Words';
-
-            const bindings = { authorName, contactEmail, cashtag, bridgeWords, archWords };
-            Object.entries(bindings).forEach(([key, val]) => {
-                document.querySelectorAll(`[data-bind="${key}"]`).forEach((el) => {
-                    el.textContent = val;
-                });
-            });
-
-            // Keep clickable mailto links synced with the updated email
-            document.querySelectorAll('[data-bind-email-link]').forEach((link) => {
-                link.setAttribute('href', `mailto:${contactEmail}`);
-            });
-
-            // Update author initials avatar
-            const initialsEl = document.getElementById('author-initials');
-            if (initialsEl) {
-                const parts = authorName.split(/\s+/).filter(Boolean);
-                initialsEl.textContent = parts.slice(0, 2).map((p) => p[0].toUpperCase()).join('') || 'BK';
-            }
-
-            renderBookDossier(activeBookKey);
-            toggleCustomizeModal(false);
-            showToast('Updated site details across both websites.');
-        }
-
         function handleFormSubmit(event, formName) {
             event.preventDefault();
             try {
                 const form = event.target;
-                const emailInput = document.getElementById('input-contactEmail');
-                const recipient = (emailInput && emailInput.value.trim()) || 'Brikintner7@gmail.com';
+                const recipient = 'Brikintner7@gmail.com';
 
                 // Collect submitted form fields into an email body
                 const lines = [];
@@ -1934,7 +1799,7 @@
                 window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
 
                 form.reset();
-                showToast(`Opening email to ${recipient} for your ${formName}.`);
+                showToast('Review the email draft in your email app and send it there. This site does not send or store submissions.');
             } catch (err) {
                 console.error('Form submission error:', err);
                 showToast('Please email Brikintner7@gmail.com directly.');
@@ -1942,7 +1807,7 @@
         }
 
         /**
-         * Switches to the UTP site if needed and smoothly scrolls to a target section (Donate or Chat).
+         * Switches to the UTP site if needed and smoothly scrolls to a target section.
          */
         function jumpToSection(sectionId) {
             const siteUtp = document.getElementById('site-utp');
@@ -1956,26 +1821,8 @@
         }
 
         // =====================================================================
-        // DONATION SECTION LOGIC
+        // OPTIONAL CASH APP TIP
         // =====================================================================
-        let donationFrequency = 'once';
-        let totalRaisedAmount = 3450;
-        let supporterCount = 48;
-        const DONATION_GOAL = 5000;
-
-        function setDonationFrequency(freq) {
-            donationFrequency = freq;
-            const onceBtn = document.getElementById('freq-once');
-            const monthlyBtn = document.getElementById('freq-monthly');
-            if (freq === 'once') {
-                onceBtn.className = 'px-4 py-1.5 rounded-lg text-xs font-semibold bg-emerald-400 text-slate-950 transition';
-                monthlyBtn.className = 'px-4 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition';
-            } else {
-                monthlyBtn.className = 'px-4 py-1.5 rounded-lg text-xs font-semibold bg-emerald-400 text-slate-950 transition';
-                onceBtn.className = 'px-4 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-white transition';
-            }
-            updateDonateButtonLabel();
-        }
 
         function selectDonationAmount(amount) {
             const input = document.getElementById('donate-custom-amount');
@@ -1999,8 +1846,7 @@
             if (!input || !label) return;
 
             const amt = Math.max(1, parseInt(input.value, 10) || 25);
-            const freqText = donationFrequency === 'once' ? 'One-Time' : 'Monthly';
-            label.textContent = `$${amt} ${freqText}`;
+            label.textContent = `$${amt}`;
 
             // Sync preset button highlight if the typed amount matches a preset
             document.querySelectorAll('.donate-amt-btn').forEach((btn) => {
@@ -2014,9 +1860,7 @@
         }
 
         function getActiveCashtag() {
-            const input = document.getElementById('input-cashtag');
-            const raw = (input && input.value.trim()) || '$BrionnaKintner';
-            return raw.startsWith('$') ? raw : `$${raw}`;
+            return '$BrionnaKintner';
         }
 
         function copyCashtag() {
@@ -2038,29 +1882,17 @@
         function handleDonationSubmit(event) {
             event.preventDefault();
             const amount = Math.max(1, parseInt(document.getElementById('donate-custom-amount').value, 10) || 25);
-            const supporterName = document.getElementById('donate-name').value.trim() || 'A generous supporter';
             const cashtag = getActiveCashtag();
 
-            totalRaisedAmount += amount;
-            supporterCount += 1;
-
-            document.getElementById('donate-total-raised').textContent = totalRaisedAmount.toLocaleString();
-            document.getElementById('donate-supporter-count').textContent = supporterCount;
-            const pct = Math.min(100, Math.round((totalRaisedAmount / DONATION_GOAL) * 100));
-            document.getElementById('donate-progress-bar').style.width = `${pct}%`;
-
-            document.getElementById('donate-name').value = '';
-            document.getElementById('donate-note').value = '';
-
-            // Open Cash App payment link with the selected dollar amount pre-filled
+            // Hand off payment to Cash App; the site cannot observe or verify payment.
             const cashAppUrl = `https://cash.app/${encodeURIComponent(cashtag)}/${amount}`;
             window.open(cashAppUrl, '_blank', 'noopener,noreferrer');
 
-            showToast(`Thank you, ${supporterName}! Opening Cash App (${cashtag}) for $${amount}.`);
+            showToast(`Opening Cash App for $${amount}. Review and confirm the payment there.`);
         }
 
         // =====================================================================
-        // LIVE CHAT AREA LOGIC
+        // LOCAL FAQ ASSISTANT
         // =====================================================================
         function sendQuickPrompt(promptText) {
             const input = document.getElementById('chat-input');
@@ -2072,20 +1904,17 @@
         function sendChatMessage(event) {
             event.preventDefault();
             const input = document.getElementById('chat-input');
-            const nameInput = document.getElementById('chat-username');
             if (!input) return;
 
             const text = input.value.trim();
             if (!text) return;
-            const sender = (nameInput && nameInput.value.trim()) || 'Guest';
-
-            appendChatBubble(sender, text, true);
+            appendChatBubble('You', text, true);
             input.value = '';
 
-            // Generate a helpful contextual reply from the Studio Guide
+            // Generate a preset FAQ reply locally in this browser.
             setTimeout(() => {
                 const reply = generateChatReply(text);
-                appendChatBubble('Studio Guide', reply, false);
+                appendChatBubble('FAQ Assistant', reply, false);
             }, 420);
         }
 
@@ -2098,12 +1927,12 @@
                 return 'The Agency of Architecture (84,000 words) by Brionna Kintner examines how built spaces and systems shape human freedom. Open the Publisher Books Portal above to inspect its full dossier and excerpt.';
             }
             if (q.includes('donate') || q.includes('support') || q.includes('contribute')) {
-                return 'Thank you for asking! You can choose a one-time or monthly contribution right above in the Support & Donation section to back the UTP Framework and both books.';
+                return 'If you wish, the Support section has an optional Cash App tip. Payments are handled externally, and this site does not track or verify them.';
             }
             if (q.includes('utp') || q.includes('framework') || q.includes('dashboard')) {
-                return 'The UTP Framework connects Unified Protocol, Meaning Bridge, Agency Engine, and Live Telemetry. Try moving the sliders in the Interactive Dashboard above to see live system coherence respond!';
+                return 'The UTP Framework connects Unified Protocol, Meaning Bridge, Agency Engine, and Telemetry. Try the Interactive Parameter Sandbox to see how its illustrative browser-based model responds to inputs.';
             }
-            return 'Thanks for your message! Your note has been logged in the chat lounge. Feel free to explore the UTP Dashboard, the Donation section, or switch to the Publisher Books Portal to preview both manuscripts.';
+            return 'This local FAQ only provides preset replies and does not send or store your message. Explore the parameter sandbox or switch to the Publisher Books Portal to preview the books.';
         }
 
         function appendChatBubble(sender, text, isUser) {
@@ -2142,7 +1971,7 @@
             const feed = document.getElementById('chat-messages');
             if (!feed) return;
             feed.innerHTML = '';
-            appendChatBubble('Studio Guide', 'Chat cleared! Ask anything about the UTP Framework or Brionna Kintner’s books.', false);
+            appendChatBubble('FAQ Assistant', 'FAQ cleared. Your messages were only displayed in this browser session.', false);
         }
 
         let toastTimer = null;
