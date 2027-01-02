@@ -120,11 +120,9 @@
                     </a>
 
                     <!-- Desktop Nav -->
-                    <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-200">
+                    <nav class="hidden md:flex items-center gap-3 lg:gap-5 text-sm font-medium text-slate-200">
                         <a href="#utp-dashboard" class="text-sky-300 hover:text-white transition">Dashboard</a>
                         <a href="#utp-layers" class="hover:text-white transition">Architecture</a>
-                        <a href="#utp-donate" class="text-emerald-300 hover:text-white transition">Donate</a>
-                        <a href="#utp-chat" class="hover:text-white transition">FAQ</a>
                         <button onclick="switchSite('publisher')" class="text-amber-300 hover:text-amber-200 transition">
                             Books &rarr;
                         </button>
@@ -656,11 +654,10 @@
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
                     </button>
 
-                    <nav id="pub-mobile-menu" class="hidden flex flex-col gap-2 w-full pb-4 pt-2 border-t border-stone-200 text-sm font-medium text-stone-600 md:flex md:w-auto md:flex-row md:items-center md:gap-6 md:border-0 md:pb-0 md:pt-0">
+                    <nav id="pub-mobile-menu" class="hidden flex flex-col gap-2 w-full pb-4 pt-2 border-t border-stone-200 text-sm font-medium text-stone-600 md:flex md:w-auto md:flex-row md:items-center md:gap-3 lg:gap-5 md:border-0 md:pb-0 md:pt-0">
                         <button onclick="switchSite('utp')" class="text-left text-sky-800 hover:text-sky-600 transition">UTP Framework</button>
                         <a href="#pub-catalog" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">The Books</a>
                         <a href="#pub-spotlight" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">Dossier &amp; Excerpts</a>
-                        <a href="#pub-companion" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">Companion Vision</a>
                         <a href="#pub-author" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="hover:text-ink transition">Author</a>
                         <a href="#pub-request" onclick="if (window.innerWidth < 768) toggleMobileMenu('pub-mobile-menu')" class="px-4 py-2 rounded-xl bg-ink text-white hover:bg-stone-800 transition shadow-sm">Request Manuscripts</a>
                     </nav>
@@ -800,6 +797,7 @@
                     <div>
                         <p class="text-amberGold font-semibold text-xs uppercase tracking-widest mb-1">Acquisitions Dossier</p>
                         <h2 class="font-serif text-3xl font-bold text-ink">Inspect Manuscript Details</h2>
+                        <p class="text-sm text-stone-600 mt-2">Select a title to update its synopsis, comparable titles, and reading sample below. The Bridge of Meaning is shown first.</p>
                     </div>
 
                     <div class="inline-flex bg-stone-100 p-1 rounded-xl border border-stone-200 self-start">
@@ -829,7 +827,7 @@
                         </div>
                         <div class="p-4 rounded-2xl bg-paper border border-stone-200">
                             <p class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Rights Available</p>
-                            <p class="text-sm font-bold text-ink mt-1">World All Languages</p>
+                            <p class="text-sm font-bold text-ink mt-1">World English / Print &amp; Digital; Translation / Foreign Rights; Audio &amp; Institutional Licensing</p>
                         </div>
                     </div>
                     <div class="grid lg:grid-cols-12 gap-8">
@@ -934,10 +932,11 @@
                         <p class="text-amberGold font-semibold text-xs uppercase tracking-widest mb-1">About the Author &amp; Creator</p>
                         <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-3" data-bind="authorName">Brionna Kintner</h2>
                         <p class="text-stone-600 leading-relaxed text-sm sm:text-base mb-4">
-                            <span data-bind="authorName">Brionna Kintner</span> is the author of <em>The Bridge of Meaning</em> and <em>The Agency of Architecture</em> and the creator of the <strong>UTP Framework</strong>. Her writing explores systems design, spatial philosophy, and human agency.
+                            <span data-bind="authorName">Brionna Kintner</span> is the author of <em>The Bridge of Meaning</em> and <em>The Agency of Architecture</em> and the creator of the <strong>UTP Framework</strong>. Her public work connects systems design, spatial philosophy, and human agency through these manuscripts and the framework project.
                         </p>
                         <div class="flex flex-wrap gap-2.5 text-xs font-medium">
-                            <span class="px-3 py-1 rounded-full bg-white border border-stone-200 text-stone-600">Available for Keynotes &amp; Podcasts</span>
+                            <a href="#pub-spotlight" class="px-3 py-1 rounded-full bg-white border border-stone-200 text-stone-700 hover:text-ink transition">Read manuscript excerpts</a>
+                            <a href="https://github.com/brikintner7-hash/utp-framework-publisher-books" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-full bg-white border border-stone-200 text-stone-700 hover:text-ink transition">View public project source</a>
                             <button onclick="switchSite('utp')" class="px-3 py-1 rounded-full bg-sky-50 border border-sky-200 text-sky-800 hover:bg-sky-100 transition">
                                 Explore UTP Framework Dashboard &rarr;
                             </button>
@@ -993,10 +992,14 @@
                         <div>
                             <label class="block text-xs font-semibold text-slate-300 uppercase tracking-wide mb-1.5">Rights / Inquiry Type</label>
                             <select class="w-full px-4 py-2.5 rounded-xl border border-slate-700 bg-slate-950 text-white text-sm focus:outline-none focus:ring-2 focus:ring-amberGold">
-                                <option>World English / Print &amp; Digital</option>
-                                <option>Literary Representation</option>
-                                <option>Translation / Foreign Rights</option>
-                                <option>Audio &amp; Institutional Licensing</option>
+                                <optgroup label="Rights">
+                                    <option>World English / Print &amp; Digital</option>
+                                    <option>Translation / Foreign Rights</option>
+                                    <option>Audio &amp; Institutional Licensing</option>
+                                </optgroup>
+                                <optgroup label="Other inquiry">
+                                    <option>Literary Representation</option>
+                                </optgroup>
                             </select>
                         </div>
                     </div>
@@ -1047,7 +1050,7 @@
                 wordCountKey: 'bridgeWords',
                 defaultWords: '78,000 Words',
                 category: 'Philosophy & Ideas',
-                rights: 'World All Languages',
+                rights: 'World English / Print & Digital; Translation / Foreign Rights; Audio & Institutional Licensing',
                 status: 'Complete Manuscript',
                 logline: 'In an era of accelerating information and collapsing shared reality, The Bridge of Meaning reveals the architecture of human understanding—and offers a clear blueprint for rebuilding coherence across language, technology, and society.',
                 synopsis: [
@@ -1073,7 +1076,7 @@
                 wordCountKey: 'archWords',
                 defaultWords: '84,000 Words',
                 category: 'Architecture & Design Theory',
-                rights: 'World All Languages',
+                rights: 'World English / Print & Digital; Translation / Foreign Rights; Audio & Institutional Licensing',
                 status: 'Complete Manuscript',
                 logline: 'Every room, city street, and digital interface quietly scripts how we think and act. The Agency of Architecture uncovers the hidden power of built environments—and shows how to design spaces and systems that expand human freedom.',
                 synopsis: [
